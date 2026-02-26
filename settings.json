@@ -1,0 +1,261 @@
+{
+  "python.autoComplete.extraPaths": [
+    "/media/tom/K-USB/sitepackages/"
+  ],
+  "python.terminal.launchArgs": [
+    "-u",
+    "${file}"
+  ],
+  "chat.disableAIFeatures": true,
+  "notebook.experimental.useMarkdownRenderer": false,
+  "python.dataScience.sendSelectionToInteractiveWindow": false,
+  "editor.fontSize": 12,
+  "editor.fontFamily": "JetBrains Mono Nl",
+  "editor.lineNumbers": "off",
+  "editor.lineHeight": 1.68,
+  "editor.glyphMargin": false,
+  "editor.folding": true,
+  "editor.foldingHighlight": true,
+  "editor.renderControlCharacters": false,
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": true,
+  "editor.background": "#F1F1F1",
+  "editor.cursorBlinking": "solid", // disables blinking
+  "editor.cursorStyle": "line",
+  // ---------------- Indentation & Bracket Guides ----------------
+  "editor.bracketPairColorization.enabled": false,
+  "editor.guides.indentation": true,
+  "editor.guides.highlightActiveIndentation": true, // legacy fallback
+  // ---------------- Workbench Colors ----------------
+  "workbench.editor.highlightModifiedTabs": true,
+  "workbench.editor.labelFormat": "short",
+  "workbench.colorCustomizations": {
+    "editor.background": "#F1F1F1", // #F1F1F1 #fafafa #f6f8fa
+    "editorCursor.foreground": "#004cffc9",
+    "editor.selectionBackground": "#b5e8ff", // light blue background
+    "editor.selectionForeground": "#ff0000", // red selected text
+    "editor.selectionHighlightBackground": "#4cb9fc66",
+    "editor.wordHighlightBackground": "#e0f7ff88",
+    "editor.wordHighlightStrongBackground": "#b5e8ff88",
+    "tab.activeBackground": "#ffffff", // Pure white for active tab
+    "tab.inactiveBackground": "#e3e3e3c4", // Light gray for inactive tabs
+    "tab.activeForeground": "#000000", // Black text on active tab
+    "tab.inactiveForeground": "#777777c5", // Dim gray for inactive text
+    "tab.activeBorder": "#0000ff", // Blue border under active tab
+    "tab.activeBorderTop": "#0800fffe",
+    "tab.activeModifiedBorder": "#d43f00", // Red border for unsaved changes
+    "tab.inactiveModifiedBorder": "#d43f00", // Faint red for unsaved inactive tabs
+    "editorGroupHeader.tabsBackground": "#f5f5f5", // Tab bar background
+    "editorGroup.border": "#cccccc",
+    // Bracket matching
+    "editorBracketMatch.border": "#04fdf92b",
+    "editorBracketMatch.background": "#00b3ff51",
+    // Indentation guides (modern + fallback)
+    "editorWhitespace.foreground": "#d3d3d3", // Fallback'
+    "editorIndentGuide.activeBackground1": "#cfcecc",
+    "editorIndentGuide.activeBackground2": "#cfcecc",
+    "editorIndentGuide.activeBackground3": "#cfcecc",
+    "editorIndentGuide.activeBackground4": "#cfcecc",
+    "editorIndentGuide.activeBackground5": "#cfcecc",
+    "editorIndentGuide.activeBackground6": "#cfcecc",
+    // non-active indent guide colors
+    "editorIndentGuide.background1": "#cfcecc",
+    "editorIndentGuide.background2": "#3a454619",
+    "editorIndentGuide.background3": "#3a454619",
+    "editorIndentGuide.background4": "#3a454619",
+    "editorIndentGuide.background5": "#3a454619",
+    "editorIndentGuide.background6": "#3a454619",
+    // Editor extras
+    "editorGutter.background": "#E7E7E7",
+    "editorInfo.border": "#4E9BB1",
+    "terminal.integrated.scrollback": 10000,
+    "terminal.integrated.lineHeight": 1,
+    "terminal.integrated.minimumContrastRatio": 1,
+    // Terminal colors
+    "terminal.background": "#252525",
+    "terminal.foreground": "#c3eff1",
+    "terminal.ansiBlack": "#353535",
+    "terminal.ansiBrightBlack": "#a39586",
+    "terminal.ansiBrightBlue": "#94b3a8",
+    "terminal.ansiBrightCyan": "#9dd08e",
+    "terminal.ansiBrightGreen": "#b9ff4f",
+    "terminal.ansiBrightMagenta": "#dc9aab",
+    "terminal.ansiBrightRed": "#fe6142",
+    "terminal.ansiBrightWhite": "#efe1bf",
+    "terminal.ansiBrightYellow": "#fcc73c",
+    "terminal.ansiBlue": "#549699",
+    "terminal.ansiCyan": "#79aa7d",
+    "terminal.ansiGreen": "#a8a521",
+    "terminal.ansiMagenta": "#bf7897",
+    "terminal.ansiRed": "#d73925",
+    "terminal.ansiWhite": "#b7a996",
+    "terminal.ansiYellow": "#dfa82a",
+    "notebook.cellEditorBackground": "#F9F9F9",
+    "notebook.cellBorderColor": "#9da9b6",
+    "notebook.focusedCellBorder": "#007acc",
+    "notebook.outputContainerBackgroundColor": "#f9f9f9"
+  },
+  // ---------------- Token Styling ----------------
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "name": "Python comments",
+        "scope": [
+          "comment",
+          "comment.line",
+          "comment.block",
+          "comment.line.number-sign.python"
+        ],
+        "settings": {
+          "foreground": "#008000",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Function & class names - declarations (Python + JS)",
+        "scope": [
+          // "entity.name.function",
+          "entity.name.function.python",
+          "entity.name.function.js",
+          // "entity.name.class",
+          "entity.name.class.python",
+          "entity.name.class.js"
+        ],
+        "settings": {
+          "fontStyle": "bold",
+          "foreground": "#000000"
+        }
+      },
+      {
+        "name": "Function & class references (JS/TS/Python)",
+        "scope": [
+          "variable.function",
+          "support.function",
+          "support.class",
+          "meta.function-call",
+          "meta.function-call.python",
+          // "meta.function-call.js",
+          "meta.class",
+          "meta.class.python"
+        ],
+        "settings": {
+          "foreground": "#000000"
+        }
+      },
+      {
+        "name": "Prevent bold on keywords like def/class/function",
+        "scope": [
+          "keyword.control.def.python",
+          "keyword.control.class.python",
+          // "storage.type.function.js",
+          "storage.type.class.js"
+        ],
+        "settings": {
+          "fontStyle": "",
+          "foreground": "#000000"
+        }
+      },
+      {
+        "name": "Bold numbers",
+        "scope": [
+          "constant.numeric"
+        ],
+        "settings": {
+          "fontStyle": "bold",
+          "foreground": "#a44506"
+        }
+      },
+      {
+        "name": "Strings in all languages",
+        "scope": [
+          "string", // Generic string scope
+          "string.quoted", // Quoted strings
+          "string.quoted.single", // '...'
+          "string.quoted.double", // "..."
+          "string.quoted.triple", // Python triple quotes
+          "string.interpolated", // Template strings (JS)
+          "string.template", // JS/TS template literals
+          "string.quoted.other" // Shell, etc.
+        ],
+        "settings": {
+          "foreground": "#7F007F"
+        }
+      },
+      // Bold & Black Operators (math, logic, assign)
+      {
+        "scope": [
+          "keyword.operator",
+          "keyword.operator.arithmetic",
+          "keyword.operator.assignment",
+          "keyword.operator.logical",
+          "keyword.operator.comparison",
+          "keyword.operator.expression",
+          "keyword.operator.math",
+          "meta.embedded.line.operator",
+          "source.python keyword.operator",
+          "source.js keyword.operator"
+        ],
+        "settings": {
+          "fontStyle": "bold",
+          "foreground": "#000000"
+        }
+      },
+      // Bold & Black Brackets / Braces / Parentheses
+      {
+        "scope": [
+          "punctuation.definition.block",
+          "punctuation.definition.parameters",
+          "punctuation.definition.group",
+          "punctuation.section.block.begin",
+          "punctuation.section.block.end",
+          "punctuation.section.parens.begin",
+          "punctuation.section.parens.end",
+          "punctuation.section.brackets.begin",
+          "punctuation.section.brackets.end",
+          "meta.brace.square",
+          "meta.brace.curly",
+          // "source.python punctuation",
+          "source.js punctuation"
+        ],
+        "settings": {
+          "fontStyle": "bold",
+          "foreground": "#000000"
+        }
+      }
+    ]
+  },
+  // ---------------- Terminal Settings ----------------
+  "terminal.integrated.fontSize": 11,
+  "terminal.integrated.lineHeight": 1.6,
+  "terminal.integrated.minimumContrastRatio": 1,
+  // ---------------- Debug Settings ----------------
+  "debug.console.fontSize": 12,
+  "debug.console.lineHeight": 1,
+  "debug.showInlineBreakpointCandidates": true,
+  // ---------------- Workbench/UI ----------------
+  "workbench.sideBar.location": "right",
+  "workbench.panel.defaultLocation": "right",
+  "breadcrumbs.enabled": false,
+  "workbench.colorTheme": "Visual Studio Light",
+  // ---------------- Markdown ----------------
+  "markdown.preview.lineHeight": 1.7,
+  // ---------------- Miscellaneous ----------------
+  "vt100.decorate-includes": "python|shellscript",
+  "security.workspace.trust.untrustedFiles": "open",
+  "terminal.integrated.tabs.enabled": false,
+  "multiCommand.commands": [
+    {
+      "command": "multiCommand.wrapInQuotes",
+      "sequence": [
+        {
+          "command": "editor.action.insertSnippet",
+          "args": {
+            "snippet": "\"${TM_SELECTED_TEXT}\""
+          }
+        }
+      ]
+    }
+  ],
+  "python.defaultInterpreterPath": "/home/tom/pyenv/bin/python",
+  "jupyter.askForKernelRestart": false
+}
